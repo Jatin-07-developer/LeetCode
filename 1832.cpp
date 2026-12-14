@@ -5,7 +5,7 @@ public:
     bool checkIfPangram(string sentence) {
         set<char> s;
         int count = 0;
-        int n = sentence.length();
+        int n = sentence.length();2
 
         for(int i=0; i<n; i++) s.insert(sentence[i]);
         for(char ch: s) count++;
